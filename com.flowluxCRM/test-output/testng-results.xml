@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-05T16:23:29 IST" name="Suite" finished-at="2025-12-05T16:27:20 IST" duration-ms="231887">
+    <groups>
+    </groups>
+    <test started-at="2025-12-05T16:23:29 IST" name="Test" finished-at="2025-12-05T16:27:20 IST" duration-ms="231887">
+      <class name="com.flowluxCRM.smoketest.SmokeClassTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.flowluxCRM.smoketest.SmokeClassTest@302552ec]" started-at="2025-12-05T16:24:54 IST" name="configBC" finished-at="2025-12-05T16:24:56 IST" duration-ms="2126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.flowluxCRM.smoketest.SmokeClassTest@302552ec]" started-at="2025-12-05T16:24:56 IST" name="configBM" finished-at="2025-12-05T16:25:05 IST" duration-ms="9353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createContactTest()[pri:0, instance:com.flowluxCRM.smoketest.SmokeClassTest@302552ec]" started-at="2025-12-05T16:25:05 IST" name="createContactTest" finished-at="2025-12-05T16:25:14 IST" duration-ms="8978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.flowluxCRM.smoketest.SmokeClassTest@302552ec]" started-at="2025-12-05T16:25:14 IST" name="configAM" finished-at="2025-12-05T16:25:17 IST" duration-ms="2659" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.flowluxCRM.smoketest.SmokeClassTest@302552ec]" started-at="2025-12-05T16:25:17 IST" name="configBM" finished-at="2025-12-05T16:25:21 IST" duration-ms="4199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createProjectTest()[pri:0, instance:com.flowluxCRM.smoketest.SmokeClassTest@302552ec]" started-at="2025-12-05T16:25:21 IST" name="createProjectTest" finished-at="2025-12-05T16:25:30 IST" duration-ms="9105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProjectTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.flowluxCRM.smoketest.SmokeClassTest@302552ec]" started-at="2025-12-05T16:25:30 IST" name="configAM" finished-at="2025-12-05T16:25:33 IST" duration-ms="2451" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.flowluxCRM.smoketest.SmokeClassTest@302552ec]" started-at="2025-12-05T16:25:33 IST" name="configBM" finished-at="2025-12-05T16:25:38 IST" duration-ms="4907" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createTaskTest()[pri:0, instance:com.flowluxCRM.smoketest.SmokeClassTest@302552ec]" started-at="2025-12-05T16:25:38 IST" name="createTaskTest" finished-at="2025-12-05T16:25:45 IST" duration-ms="6866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTaskTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.flowluxCRM.smoketest.SmokeClassTest@302552ec]" started-at="2025-12-05T16:25:45 IST" name="configAM" finished-at="2025-12-05T16:25:47 IST" duration-ms="2619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.flowluxCRM.smoketest.SmokeClassTest@302552ec]" started-at="2025-12-05T16:25:47 IST" name="configAC" finished-at="2025-12-05T16:25:48 IST" duration-ms="417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.flowluxCRM.smoketest.SmokeClassTest -->
+      <class name="com.flowluxCRM.endtoendtest.EndToEndClassTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.flowluxCRM.endtoendtest.EndToEndClassTest@3d285d7e]" started-at="2025-12-05T16:25:48 IST" name="configBC" finished-at="2025-12-05T16:25:49 IST" duration-ms="1469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.flowluxCRM.endtoendtest.EndToEndClassTest@3d285d7e]" started-at="2025-12-05T16:25:49 IST" name="configBM" finished-at="2025-12-05T16:25:58 IST" duration-ms="9032" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createContactEstimateInvoiceTest()[pri:0, instance:com.flowluxCRM.endtoendtest.EndToEndClassTest@3d285d7e]" started-at="2025-12-05T16:25:58 IST" name="createContactEstimateInvoiceTest" finished-at="2025-12-05T16:26:32 IST" duration-ms="34244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContactEstimateInvoiceTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.flowluxCRM.endtoendtest.EndToEndClassTest@3d285d7e]" started-at="2025-12-05T16:26:32 IST" name="configAM" finished-at="2025-12-05T16:26:35 IST" duration-ms="2726" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.flowluxCRM.endtoendtest.EndToEndClassTest@3d285d7e]" started-at="2025-12-05T16:26:35 IST" name="configBM" finished-at="2025-12-05T16:26:40 IST" duration-ms="4634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createOrgProjectTest()[pri:0, instance:com.flowluxCRM.endtoendtest.EndToEndClassTest@3d285d7e]" started-at="2025-12-05T16:26:40 IST" name="createOrgProjectTest" finished-at="2025-12-05T16:26:57 IST" duration-ms="17009" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createOrgProjectTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.flowluxCRM.endtoendtest.EndToEndClassTest@3d285d7e]" started-at="2025-12-05T16:26:57 IST" name="configAM" finished-at="2025-12-05T16:27:00 IST" duration-ms="2813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.flowluxCRM.endtoendtest.EndToEndClassTest@3d285d7e]" started-at="2025-12-05T16:27:00 IST" name="configBM" finished-at="2025-12-05T16:27:04 IST" duration-ms="4053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createProjectTaskTest()[pri:0, instance:com.flowluxCRM.endtoendtest.EndToEndClassTest@3d285d7e]" started-at="2025-12-05T16:27:04 IST" name="createProjectTaskTest" finished-at="2025-12-05T16:27:17 IST" duration-ms="13716" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProjectTaskTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.flowluxCRM.endtoendtest.EndToEndClassTest@3d285d7e]" started-at="2025-12-05T16:27:17 IST" name="configAM" finished-at="2025-12-05T16:27:20 IST" duration-ms="2504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.flowluxCRM.endtoendtest.EndToEndClassTest@3d285d7e]" started-at="2025-12-05T16:27:20 IST" name="configAC" finished-at="2025-12-05T16:27:20 IST" duration-ms="590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.flowluxCRM.endtoendtest.EndToEndClassTest -->
+      <class name="com.flowluxCRM.integrationtest.IntegrationClassTest">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:23:28 IST" name="configBS" finished-at="2025-12-05T16:23:29 IST" duration-ms="917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:23:29 IST" name="configBC" finished-at="2025-12-05T16:23:31 IST" duration-ms="2354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:23:31 IST" name="configBM" finished-at="2025-12-05T16:23:40 IST" duration-ms="8961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createOpportunityFromContact()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:23:40 IST" name="createOpportunityFromContact" finished-at="2025-12-05T16:23:57 IST" duration-ms="16963" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createOpportunityFromContact -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:23:57 IST" name="configAM" finished-at="2025-12-05T16:23:59 IST" duration-ms="2608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:23:59 IST" name="configBM" finished-at="2025-12-05T16:24:04 IST" duration-ms="4634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createTaskUnderProjectTest()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:24:04 IST" name="createTaskUnderProjectTest" finished-at="2025-12-05T16:24:20 IST" duration-ms="16312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTaskUnderProjectTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:24:20 IST" name="configAM" finished-at="2025-12-05T16:24:23 IST" duration-ms="2585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:24:23 IST" name="configBM" finished-at="2025-12-05T16:24:27 IST" duration-ms="4338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="linkOpportunityToInvoice()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:24:27 IST" name="linkOpportunityToInvoice" finished-at="2025-12-05T16:24:50 IST" duration-ms="23107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- linkOpportunityToInvoice -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:24:50 IST" name="configAM" finished-at="2025-12-05T16:24:53 IST" duration-ms="2788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:24:53 IST" name="configAC" finished-at="2025-12-05T16:24:54 IST" duration-ms="611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+        <test-method is-config="true" signature="configAS()[pri:0, instance:com.flowluxCRM.integrationtest.IntegrationClassTest@79079097]" started-at="2025-12-05T16:27:20 IST" name="configAS" finished-at="2025-12-05T16:27:20 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAS -->
+      </class> <!-- com.flowluxCRM.integrationtest.IntegrationClassTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
